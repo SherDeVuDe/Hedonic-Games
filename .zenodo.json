@@ -1,0 +1,12 @@
+{
+  "title": "Anonymous hedonic games on 13 agents with no individually stable partition",
+  "upload_type": "dataset",
+  "creators": [
+    {"name": "Gunananthan, Dava Xi"}
+  ],
+  "description": "Five anonymous hedonic games on 13 agents with no individually stable partition. Line i of n13_k.txt is agent i's ranking of coalition sizes, most preferred first; every ranking is single-peaked on the order in axis_n13.txt.",
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {"relation": "references", "identifier": "10.1145/3588753", "scheme": "doi"}
+  ]
+}
